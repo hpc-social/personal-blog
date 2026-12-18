@@ -37,3 +37,7 @@
   feed: https://surfthesing.blogspot.com/rss.xml
   url: https://surfthesing.blogspot.com/
   image: https://drive.google.com/file/d/1oGUJksd8gJlqNcOxGERFzpBaoAwqILrX
+- name: "Muhammad Zubair Bin Akbar"
+  tag: "muhammad-zubair-bin-akbar"
+  url: "https://hpcpulse.substack.com/"
+  feed: "https://hpcpulse.substack.com/feed"
